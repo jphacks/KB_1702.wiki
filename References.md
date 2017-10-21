@@ -10,6 +10,8 @@
 
 ## デプロイ
 
+### バイナリの送信
+
 ```shell
 scp -i ~/.ssh/jphacks.pem ~/Downloads/lgtm.jpg ec2-user@ec2-52-41-171-121.us-west-2.compute.amazonaws.com:~/
 ```
