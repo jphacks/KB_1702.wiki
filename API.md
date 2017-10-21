@@ -11,7 +11,7 @@
 
 - ルーム作成画面を返す
 
-### GET `/rooms/[room_id]`
+### GET `/rooms/[id]`
 
 - ルーム画面を返す
 
@@ -28,7 +28,7 @@
     - リクエスト：アジェンダの JSON
     - レスポンス：作成されたルーム URI
 
-### GET `/api/rooms/[room_id]`
+### GET `/api/rooms/[id]`
 
 - ルームの情報を得る
 - パラメータ
