@@ -7,3 +7,9 @@
 ## SkyWay
 
 [Home - JavaScript SDK APIリファレンス - SkyWay - Enterprise Cloud WebRTC Platform](https://webrtc.ecl.ntt.com/js-reference/)
+
+## デプロイ
+
+```shell
+scp -i ~/.ssh/jphacks.pem ~/Downloads/lgtm.jpg ec2-user@ec2-52-41-171-121.us-west-2.compute.amazonaws.com:~/
+```
