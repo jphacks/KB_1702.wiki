@@ -79,6 +79,7 @@
 
 #### レスポンス：ルーム情報の JSON
 
+```json
 {
     "room": {
         "id": "dwabdhjwabkjdbadkad",
@@ -124,3 +125,4 @@
         ]
     }
 }
+```
