@@ -2,45 +2,33 @@
 
 ## 静的ファイル
 
-### `/`
-
-#### GET
+### GET `/`
 
 - ランディングページ的なやつ
 - サービス紹介、使い方、作成ボタン
 
-### `/rooms`
-
-#### GET
+### GET `/rooms`
 
 - ルーム作成画面を返す
 
-### `/rooms/[room_id]`
-
-#### GET
+### GET `/rooms/[room_id]`
 
 - ルーム画面を返す
 
-### `/fb`
-
-#### GET
+### GET `/fb`
 
 - フィードバック画面を返す
 
 ## API
 
-### `/api/rooms`
-
-#### POST
+### POST `/api/rooms`
 
 - ルームを作成する
 - パラメータ
     - リクエスト：アジェンダの JSON
     - レスポンス：作成されたルーム URI
 
-### `/api/rooms/[room_id]`
-
-#### GET
+### GET `/api/rooms/[room_id]`
 
 - ルームの情報を得る
 - パラメータ
