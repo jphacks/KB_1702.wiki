@@ -71,7 +71,7 @@
 #### レスポンス
 
 - 作成されたルーム URI
-- 301 `/rooms/[room_id]`
+- 303 `/rooms/[room_id]`
 
 ### GET `/api/rooms/[room_id]`
 
