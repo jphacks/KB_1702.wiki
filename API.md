@@ -88,7 +88,6 @@
 
 ```json
 {
-    "id": "59eb52bb4e25ba45e93c233a",
     "room": {
         "room_id": "hdwhalndwkandla",
         "name": "うぇいサウンド",
